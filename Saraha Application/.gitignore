@@ -1,0 +1,4 @@
+node_modules/
+Config/dev.env
+Config/prod.env
+package.json
